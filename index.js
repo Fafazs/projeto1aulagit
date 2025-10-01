@@ -36,6 +36,6 @@ app.listen(process.env.PORT ?? 3000,function(erro){  // cria a aplicaÃ§Ã£o n
     if (erro){
         console.log("Erro ao Iniciar.");
     }else{
-        console.log("Servidor Iniciado.");
+        console.log(`Servidor iniciado na porta http://localhost:3000`);
     }
 })
